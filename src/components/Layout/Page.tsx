@@ -15,7 +15,7 @@ const Page: NextPage<PropsWithChildren<HomepageMeta>> = memo(({children, title, 
         <meta content={description} name="description" />
 
         {/* several domains list the same content, make sure google knows we mean this one. */}
-        <link href={`https://alexguoresume.vercel.app${pathname}`} key="canonical" rel="canonical" />
+        <link href={`https://alexresumegpt.vercel.app${pathname}`} key="canonical" rel="canonical" />
 
         <link href="/favicon.ico" rel="icon" sizes="any" />
         <link href="/site.webmanifest" rel="manifest" />
@@ -23,7 +23,7 @@ const Page: NextPage<PropsWithChildren<HomepageMeta>> = memo(({children, title, 
         {/* Open Graph : https://ogp.me/ */}
         <meta content={title} property="og:title" />
         <meta content={description} property="og:description" />
-        <meta content={`https://alexguoresume.vercel.app${pathname}`} property="og:url" />
+        <meta content={`https://alexresumegpt.vercel.app${pathname}`} property="og:url" />
         <meta content="website" property="og:type" />
 
         {/* Twitter: https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/markup */}
